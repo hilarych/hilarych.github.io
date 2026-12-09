@@ -45,4 +45,4 @@ In my free time, I like paddling (Fig. 4), sailing on the Charles River, and rol
 - BSc, Earth Sciences (Applied Geophysics), double-minor in Physics and Mathematics, Memorial University of Newfoundland, 2019
 - BBA, Finance, National Taiwan University, 2009
 
-  [[My CV]](/docs/CV_ChangH.pdf) [[Google Scholar]](https://scholar.google.com/citations?user=2VgGh4gAAAAJ)
+  [[My CV]](/docs/CV_ChangH.pdf) [[Google Scholar]](https://scholar.google.com/citations?user=GoUhzqUAAAAJ&hl=en)
